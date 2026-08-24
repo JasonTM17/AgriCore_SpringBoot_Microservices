@@ -49,7 +49,7 @@
         <bouncycastle.version>1.84</bouncycastle.version>
         <postgresql.version>42.7.13</postgresql.version>
         <!-- Override Boot-managed 3.3.14 (CVE-2026-41731 insecure deserialization) -->
-        <spring-kafka.version>3.3.16</spring-kafka.version>
+        <spring-kafka.version>4.1.1</spring-kafka.version>
         <zxing.version>3.5.4</zxing.version>
         <minio.version>9.0.1</minio.version>
         <jacoco.version>0.8.15</jacoco.version>
