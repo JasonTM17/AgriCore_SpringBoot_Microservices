@@ -7,7 +7,7 @@ COPY services ./services
 RUN --mount=type=cache,id=agricore-maven,target=/root/.m2,sharing=locked \
     mvn -q -pl services/sales-service -am package -DskipTests
 
-FROM eclipse-temurin:21-jre-alpine@sha256:3f08b13888f595cc49edabea7250ba69499ba25602b267da591720769400e08c
+FROM eclipse-temurin:21-jre-alpine@sha256:974b08960c5d96694c780e65b2d5705268ab1e1ca1a0dd0caf4ba6c3fe34d699
 ARG GIT_SHA=unknown
 LABEL org.opencontainers.image.source="https://github.com/JasonTM17/AgriCore_SpringBoot_Microservices" \
       org.opencontainers.image.licenses="MIT" \
